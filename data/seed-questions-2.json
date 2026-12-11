@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "rw-vocab-4", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "Though the mayor's proposal was initially ______ by residents, a series of public meetings gradually won over many skeptics.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"embraced"},{"id":"B","text":"resisted"},{"id":"C","text":"overlooked"},{"id":"D","text":"funded"}],
+    "correct_answer": "B",
+    "explanation": "The meetings \"won over many skeptics\", which means many residents were against the proposal at first. \"Resisted\" fits that opposition.",
+    "wrong_explanations": {"A":"If residents had embraced the proposal there would be no skeptics to win over.","C":"Being overlooked would not create skeptics who needed to be persuaded.","D":"Funding says nothing about skepticism or being won over."}
+  },
+  {
+    "slug": "rw-form-1", "section": "rw", "domain": "Standard English Conventions", "skill": "Form, Structure, and Sense", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "The library's new reading room, ______ opened in March, has quickly become popular with students.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"who"},{"id":"B","text":"which"},{"id":"C","text":"what"},{"id":"D","text":"whom"}],
+    "correct_answer": "B",
+    "explanation": "The extra information is about a thing (a room), set off by commas. \"Which\" is the relative pronoun used for things in this kind of clause.",
+    "wrong_explanations": {"A":"\"Who\" is used for people, not for a room.","C":"\"What\" cannot introduce a clause that describes a noun like this.","D":"\"Whom\" is for people and is the object form, which does not fit a room that opened."}
+  },
+  {
+    "slug": "rw-evid-3", "section": "rw", "domain": "Information and Ideas", "skill": "Command of Evidence", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "Archaeologists excavating a coastal village found fish bones in nearly every household's refuse but found cattle bones in only a few. Because cattle need grazing land, which was scarce near the coast, the archaeologists concluded that fishing was the village's main source of food.",
+    "stem": "Which finding, if true, would most strengthen the archaeologists' conclusion?",
+    "choices": [{"id":"A","text":"Most of the tools found in the village were fishing hooks and nets."},{"id":"B","text":"The cattle bones found were larger than the fish bones."},{"id":"C","text":"Villagers kept cattle on distant farmland and brought the meat into the village."},{"id":"D","text":"The coastal climate was warmer than the climate inland."}],
+    "correct_answer": "A",
+    "explanation": "The conclusion is that fishing was the main food source. Finding mostly fishing tools adds independent evidence that the villagers relied on fishing.",
+    "wrong_explanations": {"B":"The size of the bones does not show how much of each food people ate.","C":"This would weaken the conclusion, because it gives another way cattle meat could have been a major food.","D":"Climate is not connected to which food was the main source."}
+  },
+  {
+    "slug": "rw-synth-1", "section": "rw", "domain": "Expression of Ideas", "skill": "Rhetorical Synthesis", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "While researching a topic, a student has taken the following notes:\n• A study looked at the sleep of 200 teenagers.\n• Teens who slept eight or more hours scored higher on memory tests.\n• The difference averaged 12 percentage points.",
+    "stem": "The student wants to emphasize the size of the difference between the two groups. Which choice most effectively does this?",
+    "choices": [{"id":"A","text":"A study of 200 teenagers looked at sleep and memory."},{"id":"B","text":"Teens who slept at least eight hours scored, on average, 12 percentage points higher on memory tests."},{"id":"C","text":"Some teenagers sleep eight hours or more."},{"id":"D","text":"The study measured both sleep and memory in teens."}],
+    "correct_answer": "B",
+    "explanation": "Only choice B states the size of the difference (12 percentage points) and who was compared.",
+    "wrong_explanations": {"A":"It mentions the study but gives no size of any difference.","C":"It says nothing about the difference in scores.","D":"It describes what was measured, not how large the difference was."}
+  },
+  {
+    "slug": "rw-vocab-5", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "The recipe is so ______ that even a beginner can make it without help.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"complicated"},{"id":"B","text":"simple"},{"id":"C","text":"expensive"},{"id":"D","text":"unusual"}],
+    "correct_answer": "B",
+    "explanation": "A beginner can make it without help, so the recipe must be simple.",
+    "wrong_explanations": {"A":"A complicated recipe would be hard for a beginner.","C":"Cost does not explain why a beginner needs no help.","D":"Being unusual does not make a recipe easy to make."}
+  },
+  {
+    "slug": "rw-bound-1", "section": "rw", "domain": "Standard English Conventions", "skill": "Boundaries", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "She packed everything she needed ______ a tent, a sleeping bag, and a flashlight.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":","},{"id":"B","text":":"},{"id":"C","text":";"},{"id":"D","text":"No punctuation"}],
+    "correct_answer": "B",
+    "explanation": "\"She packed everything she needed\" is a complete sentence, and the list that follows explains what she needed. A colon introduces that list.",
+    "wrong_explanations": {"A":"A comma does not properly connect a complete sentence to a list that explains it.","C":"A semicolon joins two complete sentences, and the list is not one.","D":"With no punctuation, \"needed a tent\" runs on and reads as if the items were what she needed to do."}
+  },
+  {
+    "slug": "rw-main-3", "section": "rw", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "Sea otters use rocks to crack open shellfish. A young otter often keeps a favorite rock in a pouch of loose skin under its foreleg and may use the same rock for years.",
+    "stem": "Which choice best states the main idea of the text?",
+    "choices": [{"id":"A","text":"Young sea otters are unable to open shellfish."},{"id":"B","text":"Sea otters use rocks as tools, and some keep one favorite rock for years."},{"id":"C","text":"Sea otters prefer shellfish to all other foods."},{"id":"D","text":"Loose skin helps otters swim faster."}],
+    "correct_answer": "B",
+    "explanation": "The text says otters use rocks to open shellfish and that a young otter may keep one favorite rock for years.",
+    "wrong_explanations": {"A":"The text says otters can open shellfish using rocks.","C":"The text does not compare shellfish with other foods.","D":"The loose skin is described as a pouch for the rock, not as helping them swim."}
+  },
+  {
+    "slug": "rw-verb-1", "section": "rw", "domain": "Standard English Conventions", "skill": "Form, Structure, and Sense", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "Yesterday, the team ______ the final game at home.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"win"},{"id":"B","text":"wins"},{"id":"C","text":"won"},{"id":"D","text":"winning"}],
+    "correct_answer": "C",
+    "explanation": "\"Yesterday\" shows the action is in the past, so the past tense \"won\" is needed.",
+    "wrong_explanations": {"A":"\"Win\" is present tense and does not fit \"yesterday\".","B":"\"Wins\" is present tense and does not fit \"yesterday\".","D":"\"Winning\" cannot be the main verb here without a helping verb."}
+  },
+  {
+    "slug": "rw-vocab-6", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "The senator's ______ remarks, which neither praised nor condemned the bill, left reporters unsure of her position.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"equivocal"},{"id":"B","text":"scathing"},{"id":"C","text":"effusive"},{"id":"D","text":"candid"}],
+    "correct_answer": "A",
+    "explanation": "Remarks that neither praise nor condemn, and leave her position unclear, are \"equivocal\", meaning open to more than one interpretation.",
+    "wrong_explanations": {"B":"\"Scathing\" means harshly critical, but the remarks did not condemn the bill.","C":"\"Effusive\" means overly enthusiastic, but the remarks did not praise the bill.","D":"\"Candid\" means frank and clear, which would not leave reporters unsure."}
+  },
+  {
+    "slug": "rw-evid-4", "section": "rw", "domain": "Information and Ideas", "skill": "Command of Evidence", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "A city added protected bike lanes downtown in 2022. Between 2021 and 2023, weekday bike trips downtown rose from 3,000 to 4,500, while bus ridership downtown stayed about the same. A councilmember claims the new lanes caused the increase in bike trips.",
+    "stem": "Which finding, if true, would most weaken the councilmember's claim?",
+    "choices": [{"id":"A","text":"In a neighborhood with no new bike lanes, weekday bike trips rose from 2,800 to 4,200 over the same period."},{"id":"B","text":"The protected lanes cost the city $2 million to build."},{"id":"C","text":"Some downtown cyclists said they feel safer in protected lanes."},{"id":"D","text":"Bus ridership downtown stayed about the same between 2021 and 2023."}],
+    "correct_answer": "A",
+    "explanation": "If bike trips rose by a similar amount where there were no new lanes, something other than the lanes probably caused the increase. That weakens the claim.",
+    "wrong_explanations": {"B":"The cost of the lanes says nothing about whether they caused more cycling.","C":"Feeling safer would support the claim, not weaken it.","D":"This is already stated in the text and does not address what caused the rise in bike trips."}
+  },
+  {
+    "slug": "rw-mod-1", "section": "rw", "domain": "Standard English Conventions", "skill": "Form, Structure, and Sense", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "Walking along the shore at dawn, ______",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"a pod of dolphins surprised the hikers."},{"id":"B","text":"the hikers spotted a pod of dolphins."},{"id":"C","text":"the sight of dolphins thrilled the hikers."},{"id":"D","text":"dolphins appeared in the water."}],
+    "correct_answer": "B",
+    "explanation": "The opening phrase \"Walking along the shore\" must describe the person doing the walking. Only \"the hikers\" can be walking, so the hikers must come right after the comma.",
+    "wrong_explanations": {"A":"This makes it sound like the dolphins were walking along the shore.","C":"This makes it sound like the sight was walking along the shore.","D":"This makes it sound like the dolphins were walking along the shore."}
+  },
+  {
+    "slug": "rw-trans-3", "section": "rw", "domain": "Expression of Ideas", "skill": "Transitions", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "Early critics dismissed the film as slow and overly quiet. ______ it has since become one of the most studied works in its genre.",
+    "stem": "Which choice completes the text with the most logical transition?",
+    "choices": [{"id":"A","text":"Similarly,"},{"id":"B","text":"Specifically,"},{"id":"C","text":"Still,"},{"id":"D","text":"Therefore,"}],
+    "correct_answer": "C",
+    "explanation": "The first sentence is about early rejection and the second about later respect, which is a contrast. \"Still\" signals that contrast.",
+    "wrong_explanations": {"A":"\"Similarly\" signals a likeness, but the two sentences are opposite in tone.","B":"\"Specifically\" introduces a detail of the first sentence, which this is not.","D":"\"Therefore\" signals a result, but its later fame was not caused by the dismissal."}
+  },
+  {
+    "slug": "math-line-3", "section": "math", "domain": "Algebra", "skill": "Linear equations in two variables", "difficulty": 2, "question_type": "spr", "demo_slot": "m1",
+    "stem": "A line has the equation y = 3x − 4. For what value of x is y = 11?",
+    "choices": null, "correct_answer": "5",
+    "explanation": "Set y = 11: 3x − 4 = 11. Add 4: 3x = 15. Divide by 3: x = 5."
+  },
+  {
+    "slug": "math-equiv-2", "section": "math", "domain": "Advanced Math", "skill": "Equivalent expressions", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "Which expression is equivalent to (x + 3)² − 9?",
+    "choices": [{"id":"A","text":"x²"},{"id":"B","text":"x² + 6x"},{"id":"C","text":"x² + 6x + 18"},{"id":"D","text":"x² − 6"}],
+    "correct_answer": "B",
+    "explanation": "Expand: (x + 3)² = x² + 6x + 9. Then subtract 9: x² + 6x.",
+    "wrong_explanations": {"A":"This drops the middle term 6x. Squaring a binomial gives three terms, not two.","C":"This adds 9 instead of subtracting it.","D":"This treats (x + 3)² as x² + 3, which is not how squaring a binomial works."}
+  },
+  {
+    "slug": "math-pct-1", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "Percentages", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "A jacket originally priced at $80 is on sale for 25% off. What is the sale price, in dollars?",
+    "choices": [{"id":"A","text":"55"},{"id":"B","text":"60"},{"id":"C","text":"65"},{"id":"D","text":"20"}],
+    "correct_answer": "B",
+    "explanation": "25% of $80 is 0.25 × 80 = $20. The sale price is 80 − 20 = $60.",
+    "wrong_explanations": {"A":"This subtracts 25 dollars instead of 25 percent.","C":"This would only be 18.75% off, not 25% off.","D":"$20 is the amount of the discount, not the sale price."}
+  },
+  {
+    "slug": "math-tri-1", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Lines, angles, and triangles", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "The angles of a triangle measure 2x°, 3x° and 4x°. What is the measure, in degrees, of the largest angle?",
+    "choices": [{"id":"A","text":"60"},{"id":"B","text":"70"},{"id":"C","text":"80"},{"id":"D","text":"90"}],
+    "correct_answer": "C",
+    "explanation": "The angles add up to 180: 2x + 3x + 4x = 9x = 180, so x = 20. The largest angle is 4x = 80.",
+    "wrong_explanations": {"A":"60 is the middle angle (3x), not the largest.","B":"An angle of 70 does not fit the 2 : 3 : 4 ratio with a total of 180°.","D":"4x = 90 gives x = 22.5, and the angles would add up to 202.5, not 180."}
+  },
+  {
+    "slug": "math-pct-2", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "Percentages", "difficulty": 1, "question_type": "spr", "demo_slot": "easy",
+    "stem": "What is 15% of 200?",
+    "choices": null, "correct_answer": "30",
+    "explanation": "15% = 0.15, and 0.15 × 200 = 30."
+  },
+  {
+    "slug": "math-func-1", "section": "math", "domain": "Algebra", "skill": "Linear functions", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "If f(x) = 4x + 1, what is the value of f(3)?",
+    "choices": [{"id":"A","text":"7"},{"id":"B","text":"12"},{"id":"C","text":"13"},{"id":"D","text":"15"}],
+    "correct_answer": "C",
+    "explanation": "Replace x with 3: f(3) = 4(3) + 1 = 12 + 1 = 13.",
+    "wrong_explanations": {"A":"This adds 4 + 3 instead of multiplying 4 by 3.","B":"This forgets to add the 1.","D":"This computes 4(3) + 3 instead of 4(3) + 1."}
+  },
+  {
+    "slug": "math-rate-1", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "Ratios, rates, proportional relationships, and units", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "A car travels 150 miles in 3 hours at a constant speed. At this rate, how many miles will it travel in 5 hours?",
+    "choices": [{"id":"A","text":"200"},{"id":"B","text":"250"},{"id":"C","text":"300"},{"id":"D","text":"450"}],
+    "correct_answer": "B",
+    "explanation": "The speed is 150 ÷ 3 = 50 miles per hour. In 5 hours the car travels 50 × 5 = 250 miles.",
+    "wrong_explanations": {"A":"This adds 50 miles to 150, but the distance grows by 50 miles every hour for 2 more hours.","C":"This doubles 150, which would be 6 hours, not 5.","D":"This multiplies 150 by 3, which does not match the 5 hours."}
+  },
+  {
+    "slug": "math-area-2", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Area and volume", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "What is the area of a triangle with a base of 10 and a height of 6?",
+    "choices": [{"id":"A","text":"16"},{"id":"B","text":"30"},{"id":"C","text":"60"},{"id":"D","text":"120"}],
+    "correct_answer": "B",
+    "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30.",
+    "wrong_explanations": {"A":"This adds the base and height (10 + 6).","C":"This is base × height, which forgets the ½.","D":"This is twice base × height, far larger than the area of the triangle."}
+  },
+  {
+    "slug": "math-quad-2", "section": "math", "domain": "Advanced Math", "skill": "Nonlinear equations in one variable", "difficulty": 3, "question_type": "spr", "demo_slot": "hard",
+    "stem": "If x² − 5x − 14 = 0 and x > 0, what is the value of x?",
+    "choices": null, "correct_answer": "7",
+    "explanation": "Factor: (x − 7)(x + 2) = 0, so x = 7 or x = −2. Since x > 0, x = 7."
+  },
+  {
+    "slug": "math-sys-2", "section": "math", "domain": "Algebra", "skill": "Systems of two linear equations", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "stem": "The system of equations y = 2x + 1 and y = −x + 7 has one solution (x, y). What is the value of y?",
+    "choices": [{"id":"A","text":"2"},{"id":"B","text":"3"},{"id":"C","text":"5"},{"id":"D","text":"7"}],
+    "correct_answer": "C",
+    "explanation": "Set the right sides equal: 2x + 1 = −x + 7, so 3x = 6 and x = 2. Then y = 2(2) + 1 = 5.",
+    "wrong_explanations": {"A":"2 is the value of x, not y.","B":"3 is the coefficient left when solving, not a coordinate of the solution.","D":"7 is the y-intercept of the second line, not the solution."}
+  },
+  {
+    "slug": "math-data-2", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "One-variable data: distributions and measures of center", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "stem": "A data set is 2, 4, 4, 6, 9. If the value 9 is replaced with 19, which statement about the mean and the median is true?",
+    "choices": [{"id":"A","text":"Both the mean and the median increase."},{"id":"B","text":"The mean increases and the median stays the same."},{"id":"C","text":"The median increases and the mean stays the same."},{"id":"D","text":"Neither the mean nor the median changes."}],
+    "correct_answer": "B",
+    "explanation": "Before: the mean is 25 ÷ 5 = 5 and the median is 4. After: the set is 2, 4, 4, 6, 19, with a mean of 35 ÷ 5 = 7 and a median of 4. The mean increases, the median stays the same.",
+    "wrong_explanations": {"A":"The median is the middle value, 4, and it does not change.","C":"The median stays at 4, and the mean does change because the total changes.","D":"The total increases by 10, so the mean changes from 5 to 7."}
+  },
+  {
+    "slug": "math-cone-1", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Area and volume", "difficulty": 3, "question_type": "spr", "demo_slot": "hard",
+    "stem": "A right circular cone has a volume of 12π cubic units and a base radius of 3 units. What is the height of the cone, in units?",
+    "choices": null, "correct_answer": "4",
+    "explanation": "The volume of a cone is V = ⅓πr²h. So 12π = ⅓π(3²)h = 3πh. Divide both sides by 3π: h = 4."
+  }
+]

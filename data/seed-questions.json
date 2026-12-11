@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "rw-vocab-1", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "The scientist's findings were initially met with skepticism, but after several independent labs replicated her results, even her harshest critics acknowledged that her conclusions were ______.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"dubious"},{"id":"B","text":"valid"},{"id":"C","text":"incidental"},{"id":"D","text":"ambiguous"}],
+    "correct_answer": "B",
+    "explanation": "The word \"but\" signals a shift from skepticism to acceptance. Once independent labs repeated the work and got the same results, even critics would agree the conclusions were sound, so \"valid\" fits.",
+    "wrong_explanations": {"A":"\"Dubious\" means doubtful. That repeats the original skepticism instead of showing the shift the sentence describes.","C":"\"Incidental\" means minor or accidental. Replication says nothing about the conclusions being minor.","D":"\"Ambiguous\" means unclear. Repeated results would make the conclusions clearer, not less clear."}
+  },
+  {
+    "slug": "rw-sv-1", "section": "rw", "domain": "Standard English Conventions", "skill": "Subject-Verb Agreement", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "The committee, along with several local volunteers, ______ the annual book fair every spring.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"organize"},{"id":"B","text":"organizes"},{"id":"C","text":"have organized"},{"id":"D","text":"are organizing"}],
+    "correct_answer": "B",
+    "explanation": "The subject is \"the committee\", which is singular. The phrase \"along with several local volunteers\" is an add-on and does not change the number of the subject. \"Every spring\" shows a repeated action, so the singular present tense \"organizes\" is correct.",
+    "wrong_explanations": {"A":"\"Organize\" is a plural verb form and does not agree with the singular subject \"committee\".","C":"\"Have organized\" is plural, and the present perfect does not fit the repeated action shown by \"every spring\".","D":"\"Are organizing\" is plural and describes an action in progress, not a repeated yearly event."}
+  },
+  {
+    "slug": "rw-evid-1", "section": "rw", "domain": "Information and Ideas", "skill": "Command of Evidence", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "Researchers tracking urban sparrows found that birds nesting near busy roads sang at higher pitches than birds in quiet parks. The researchers suggest the higher pitch helps the song carry over low-frequency traffic noise.",
+    "stem": "Which finding, if true, would most directly support the researchers' suggestion?",
+    "choices": [{"id":"A","text":"Sparrows in quiet parks also sometimes sing at high pitches."},{"id":"B","text":"Traffic noise is mostly low-frequency, and low-pitched songs are harder to hear when masked by such noise."},{"id":"C","text":"Sparrows near roads begin nesting earlier in the spring."},{"id":"D","text":"Urban sparrows are on average slightly smaller than rural sparrows."}],
+    "correct_answer": "B",
+    "explanation": "The suggestion is that high pitch helps songs be heard over low-frequency noise. Choice B directly connects the two: the noise is low-frequency and masks low-pitched songs, so higher pitches would be heard more easily.",
+    "wrong_explanations": {"A":"This is about parks, not about how pitch helps near traffic. It does not support the suggestion.","C":"Nesting time has no link to song pitch or to hearing over noise.","D":"Body size might affect pitch, but it does not show that higher pitch helps songs carry over traffic noise."}
+  },
+  {
+    "slug": "rw-trans-1", "section": "rw", "domain": "Expression of Ideas", "skill": "Transitions", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "passage": "Maria wanted to reduce her household's water use. ______ she installed low-flow showerheads and began collecting rainwater for her garden.",
+    "stem": "Which choice completes the text with the most logical transition?",
+    "choices": [{"id":"A","text":"Nevertheless,"},{"id":"B","text":"To that end,"},{"id":"C","text":"In contrast,"},{"id":"D","text":"Likewise,"}],
+    "correct_answer": "B",
+    "explanation": "The second sentence describes actions taken to achieve the goal in the first sentence. \"To that end\" means \"for that purpose\", which is exactly the relationship.",
+    "wrong_explanations": {"A":"\"Nevertheless\" signals a contrast or surprise. Her actions follow naturally from her goal.","C":"\"In contrast\" introduces an opposite. Nothing here is being contrasted.","D":"\"Likewise\" adds a similar idea. The second sentence is an action taken for the goal, not a parallel idea."}
+  },
+  {
+    "slug": "rw-vocab-2", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "The hikers were ______ for the sudden storm, having brought neither rain jackets nor shelter.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"ready"},{"id":"B","text":"unprepared"},{"id":"C","text":"eager"},{"id":"D","text":"grateful"}],
+    "correct_answer": "B",
+    "explanation": "They brought neither jackets nor shelter, so they were not prepared for the storm.",
+    "wrong_explanations": {"A":"\"Ready\" is the opposite of what the clue shows.","C":"\"Eager\" means excited. Nothing in the sentence suggests excitement.","D":"\"Grateful\" does not fit a group caught without protection."}
+  },
+  {
+    "slug": "rw-sv-2", "section": "rw", "domain": "Standard English Conventions", "skill": "Subject-Verb Agreement", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "Each of the students ______ a library card.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"have"},{"id":"B","text":"has"},{"id":"C","text":"are having"},{"id":"D","text":"were"}],
+    "correct_answer": "B",
+    "explanation": "\"Each\" is singular, so it takes the singular verb \"has\".",
+    "wrong_explanations": {"A":"\"Have\" is plural. \"Each\" needs a singular verb.","C":"\"Are having\" is plural and also changes the meaning to an action in progress.","D":"\"Were\" is plural past tense and does not give the meaning \"holds a card\"."}
+  },
+  {
+    "slug": "rw-main-2", "section": "rw", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "Honeybees tell nestmates where to find food through a \"waggle dance.\" The angle of the dance relative to vertical shows the direction of the food relative to the sun, and the length of the waggle shows how far away the food is.",
+    "stem": "According to the text, what does the length of the waggle show?",
+    "choices": [{"id":"A","text":"The direction of the food"},{"id":"B","text":"The distance to the food"},{"id":"C","text":"The type of flower"},{"id":"D","text":"The time of day"}],
+    "correct_answer": "B",
+    "explanation": "The text states that the length of the waggle shows how far away the food is, which is distance.",
+    "wrong_explanations": {"A":"Direction is shown by the angle of the dance, not the length of the waggle.","C":"The text never mentions flower type.","D":"The text never mentions time of day."}
+  },
+  {
+    "slug": "rw-trans-2", "section": "rw", "domain": "Expression of Ideas", "skill": "Transitions", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "passage": "The restaurant has received excellent reviews. ______ it is difficult to get a table on weekends.",
+    "stem": "Which choice completes the text with the most logical transition?",
+    "choices": [{"id":"A","text":"Nevertheless,"},{"id":"B","text":"Consequently,"},{"id":"C","text":"Instead,"},{"id":"D","text":"Alternatively,"}],
+    "correct_answer": "B",
+    "explanation": "Great reviews lead to high demand, so a hard-to-book weekend table is a result. \"Consequently\" shows that cause and effect.",
+    "wrong_explanations": {"A":"\"Nevertheless\" shows contrast, but the second sentence follows from the first.","C":"\"Instead\" suggests a replacement, which does not fit.","D":"\"Alternatively\" offers another option, which the sentence does not do."}
+  },
+  {
+    "slug": "rw-main-1", "section": "rw", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "In her essay, the critic argues that the novelist's early fiction, often dismissed as merely sentimental, in fact uses sentimentality strategically, relying on readers' expectation of consolation in order to unsettle them rather than soothe them. This reading, the critic concedes, runs counter to the prevailing view, yet it better accounts for the novels' abrupt, unresolved endings.",
+    "stem": "Which choice best states the main idea of the text?",
+    "choices": [{"id":"A","text":"The novelist's early fiction is widely praised for the comfort it gives readers."},{"id":"B","text":"A critic proposes that the novelist's seemingly sentimental early work uses sentiment deliberately to disturb readers, and points to the unresolved endings as support."},{"id":"C","text":"The prevailing view of the novelist's work is correct despite the critic's objections."},{"id":"D","text":"The novelist's later fiction gave up sentimentality in favor of unresolved endings."}],
+    "correct_answer": "B",
+    "explanation": "The text presents a critic's claim (sentimentality used on purpose to unsettle readers), admits it goes against the common view, and offers the unresolved endings as support. Only B covers all of that.",
+    "wrong_explanations": {"A":"The text says the work is often dismissed as sentimental. It does not say it is praised for comfort.","C":"The critic argues against the prevailing view, and the text does not say that view is correct.","D":"The text is about the early fiction, not the later fiction."}
+  },
+  {
+    "slug": "rw-vocab-3", "section": "rw", "domain": "Craft and Structure", "skill": "Words in Context", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "Although the architect's early designs were considered ______, favoring elaborate ornament over function, her later work embraced restraint.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": [{"id":"A","text":"spartan"},{"id":"B","text":"florid"},{"id":"C","text":"pragmatic"},{"id":"D","text":"modest"}],
+    "correct_answer": "B",
+    "explanation": "The clue is \"favoring elaborate ornament over function\", and \"although\" contrasts this with later restraint. \"Florid\" means overly decorated, which fits.",
+    "wrong_explanations": {"A":"\"Spartan\" means plain and severe, the opposite of elaborate ornament.","C":"\"Pragmatic\" means practical, but the early designs favored ornament over function.","D":"\"Modest\" means unshowy, which contradicts \"elaborate ornament\"."}
+  },
+  {
+    "slug": "rw-sv-3", "section": "rw", "domain": "Standard English Conventions", "skill": "Subject-Verb Agreement", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "The data, which ______ collected over a decade by researchers at three universities, suggest that coastal erosion is accelerating.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [{"id":"A","text":"was"},{"id":"B","text":"were"},{"id":"C","text":"has been"},{"id":"D","text":"is"}],
+    "correct_answer": "B",
+    "explanation": "The main verb \"suggest\" is plural, so the sentence treats \"data\" as plural. The relative clause must match, and \"were collected\" is the plural past passive that fits \"over a decade\".",
+    "wrong_explanations": {"A":"\"Was\" is singular and conflicts with the plural use of \"data\" shown by \"suggest\".","C":"\"Has been\" is singular and conflicts with the plural use of \"data\".","D":"\"Is\" is singular, and the present tense does not fit work done over a past decade."}
+  },
+  {
+    "slug": "rw-evid-2", "section": "rw", "domain": "Information and Ideas", "skill": "Command of Evidence", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "passage": "A team measured the growth of two plant varieties under identical light. Variety X grew an average of 4 cm per week and Variety Y grew 6 cm per week. The team hypothesized that Y's faster growth resulted from its higher chlorophyll content.",
+    "stem": "Which finding, if true, would most weaken the team's hypothesis?",
+    "choices": [{"id":"A","text":"Y's chlorophyll content was measured to be higher than X's."},{"id":"B","text":"X and Y had nearly identical chlorophyll content when measured."},{"id":"C","text":"Y's leaves were larger than X's."},{"id":"D","text":"Both varieties grew faster in brighter light."}],
+    "correct_answer": "B",
+    "explanation": "The hypothesis needs Y to have more chlorophyll than X. If their chlorophyll is nearly the same, chlorophyll cannot explain the growth difference, which weakens the hypothesis.",
+    "wrong_explanations": {"A":"This supports the hypothesis because it confirms Y has more chlorophyll.","C":"Larger leaves are another possible explanation, but they do not rule out chlorophyll, so the hypothesis is not directly weakened.","D":"Light affects both varieties and was kept identical, so it says nothing about why Y grew faster."}
+  },
+  {
+    "slug": "math-lin-1", "section": "math", "domain": "Algebra", "skill": "Linear equations in one variable", "difficulty": 2, "question_type": "spr", "demo_slot": "m1",
+    "stem": "If 3x + 7 = 25, what is the value of 6x + 5?",
+    "choices": null, "correct_answer": "41",
+    "explanation": "Subtract 7: 3x = 18, so x = 6. Then 6x + 5 = 36 + 5 = 41. Shortcut: 6x is twice 3x, so 6x = 36."
+  },
+  {
+    "slug": "math-quad-1", "section": "math", "domain": "Advanced Math", "skill": "Nonlinear equations in one variable", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "What is the sum of all values of x for which x² − 6x + 5 = 0?",
+    "choices": [{"id":"A","text":"−6"},{"id":"B","text":"−5"},{"id":"C","text":"5"},{"id":"D","text":"6"}],
+    "correct_answer": "D",
+    "explanation": "Factor: (x − 1)(x − 5) = 0, so x = 1 or x = 5. The sum is 6. You can also use the fact that the sum of the roots is −b/a = 6.",
+    "wrong_explanations": {"A":"The sum of the roots is −b/a = 6. −6 is a sign error.","B":"The roots are 1 and 5, both positive, so the sum cannot be negative.","C":"5 is the product of the roots (c/a), not the sum."}
+  },
+  {
+    "slug": "math-word-1", "section": "math", "domain": "Algebra", "skill": "Linear equations in one variable", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "A store sells notebooks for $4 each and pens for $1.50 each. Maria buys 5 notebooks and some pens and spends $29 in total. How many pens did she buy?",
+    "choices": [{"id":"A","text":"4"},{"id":"B","text":"5"},{"id":"C","text":"6"},{"id":"D","text":"8"}],
+    "correct_answer": "C",
+    "explanation": "Notebooks cost 5 × 4 = $20. The pens cost 29 − 20 = $9. At $1.50 each, 9 ÷ 1.5 = 6 pens.",
+    "wrong_explanations": {"A":"4 pens cost $6, so the total would be $26, not $29.","B":"5 pens cost $7.50, so the total would be $27.50.","D":"8 pens cost $12, so the total would be $32."}
+  },
+  {
+    "slug": "math-circle-1", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Circles", "difficulty": 2, "question_type": "mcq", "demo_slot": "m1",
+    "stem": "A circle has a circumference of 10π. What is the area of the circle, in terms of π?",
+    "choices": [{"id":"A","text":"5π"},{"id":"B","text":"10π"},{"id":"C","text":"25π"},{"id":"D","text":"100π"}],
+    "correct_answer": "C",
+    "explanation": "Circumference = 2πr = 10π, so r = 5. Area = πr² = 25π.",
+    "wrong_explanations": {"A":"5π comes from using r × π. Area uses r squared.","B":"10π is the circumference, not the area.","D":"100π comes from squaring the 10 in the circumference instead of finding r first."}
+  },
+  {
+    "slug": "math-lin-2", "section": "math", "domain": "Algebra", "skill": "Linear equations in one variable", "difficulty": 1, "question_type": "spr", "demo_slot": "easy",
+    "stem": "If 5x − 3 = 22, what is the value of x?",
+    "choices": null, "correct_answer": "5",
+    "explanation": "Add 3 to both sides: 5x = 25. Divide by 5: x = 5."
+  },
+  {
+    "slug": "math-mean-1", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "One-variable data: distributions and measures of center", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "The mean of five numbers is 12. Four of the numbers are 10, 11, 13 and 14. What is the fifth number?",
+    "choices": [{"id":"A","text":"10"},{"id":"B","text":"11"},{"id":"C","text":"12"},{"id":"D","text":"14"}],
+    "correct_answer": "C",
+    "explanation": "The five numbers add up to 5 × 12 = 60. The four given numbers add up to 48, so the fifth is 60 − 48 = 12.",
+    "wrong_explanations": {"A":"With 10 the sum would be 58 and the mean 11.6.","B":"With 11 the sum would be 59 and the mean 11.8.","D":"With 14 the sum would be 62 and the mean 12.4."}
+  },
+  {
+    "slug": "math-perim-1", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Area and volume", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "A rectangle has a length of 9 and a width of 4. What is the perimeter of the rectangle?",
+    "choices": [{"id":"A","text":"13"},{"id":"B","text":"26"},{"id":"C","text":"36"},{"id":"D","text":"52"}],
+    "correct_answer": "B",
+    "explanation": "Perimeter = 2 × (9 + 4) = 26.",
+    "wrong_explanations": {"A":"13 is only length plus width, which is half the perimeter.","C":"36 is the area (9 × 4), not the perimeter.","D":"52 is twice the correct perimeter."}
+  },
+  {
+    "slug": "math-exp-1", "section": "math", "domain": "Advanced Math", "skill": "Equivalent expressions", "difficulty": 1, "question_type": "mcq", "demo_slot": "easy",
+    "stem": "What is the value of 2³ · 2²?",
+    "choices": [{"id":"A","text":"10"},{"id":"B","text":"25"},{"id":"C","text":"32"},{"id":"D","text":"64"}],
+    "correct_answer": "C",
+    "explanation": "When multiplying powers with the same base, add the exponents: 2³ · 2² = 2⁵ = 32.",
+    "wrong_explanations": {"A":"10 comes from 2 × 5. The exponent 5 stays an exponent.","B":"25 swaps the base and exponent (5² instead of 2⁵).","D":"64 comes from multiplying the exponents (2⁶) instead of adding them."}
+  },
+  {
+    "slug": "math-sys-1", "section": "math", "domain": "Algebra", "skill": "Systems of two linear equations", "difficulty": 3, "question_type": "spr", "demo_slot": "hard",
+    "stem": "If 3x + 2y = 19 and x − y = −2, what is the value of xy?",
+    "choices": null, "correct_answer": "15",
+    "explanation": "From the second equation, x = y − 2. Substitute: 3(y − 2) + 2y = 19, so 5y = 25 and y = 5. Then x = 3 and xy = 15."
+  },
+  {
+    "slug": "math-min-1", "section": "math", "domain": "Advanced Math", "skill": "Nonlinear functions", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "stem": "If f(x) = 2x² − 8x + 3, what is the minimum value of f(x)?",
+    "choices": [{"id":"A","text":"−8"},{"id":"B","text":"−5"},{"id":"C","text":"−3"},{"id":"D","text":"3"}],
+    "correct_answer": "B",
+    "explanation": "The vertex is at x = −b/(2a) = 8/4 = 2. Then f(2) = 2(4) − 16 + 3 = −5. The parabola opens upward, so −5 is the minimum.",
+    "wrong_explanations": {"A":"−8 is the coefficient of x, not the vertex value.","C":"−3 is f(1), which is not the vertex.","D":"3 is f(0), the y-intercept, not the minimum."}
+  },
+  {
+    "slug": "math-prob-1", "section": "math", "domain": "Problem-Solving and Data Analysis", "skill": "Probability", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "stem": "A bag contains 3 red marbles and 5 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red?",
+    "choices": [{"id":"A","text":"9/64"},{"id":"B","text":"3/28"},{"id":"C","text":"3/8"},{"id":"D","text":"1/4"}],
+    "correct_answer": "B",
+    "explanation": "The first is red with probability 3/8. With one red gone, the second is red with probability 2/7. Multiply: (3/8)(2/7) = 6/56 = 3/28.",
+    "wrong_explanations": {"A":"9/64 = (3/8)(3/8) assumes the first marble is put back (with replacement).","C":"3/8 is only the probability that the first marble is red.","D":"1/4 does not come from multiplying the two correct probabilities."}
+  },
+  {
+    "slug": "math-trig-1", "section": "math", "domain": "Geometry and Trigonometry", "skill": "Right triangles and trigonometry", "difficulty": 3, "question_type": "mcq", "demo_slot": "hard",
+    "stem": "In right triangle ABC, angle C is 90°, AB = 13 and BC = 5. What is the value of sin A?",
+    "choices": [{"id":"A","text":"5/13"},{"id":"B","text":"12/13"},{"id":"C","text":"5/12"},{"id":"D","text":"13/5"}],
+    "correct_answer": "A",
+    "explanation": "AB is the hypotenuse, and BC is the side opposite angle A. So sin A = opposite / hypotenuse = 5/13.",
+    "wrong_explanations": {"B":"AC = 12, so 12/13 is cos A, not sin A.","C":"5/12 is tan A (opposite over adjacent).","D":"13/5 is the reciprocal of sin A."}
+  }
+]
